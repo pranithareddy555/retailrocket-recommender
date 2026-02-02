@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data/events.csv
+data/*.zip
+.ipynb_checkpoints/
+recommendations.csv
